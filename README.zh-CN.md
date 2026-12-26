@@ -36,7 +36,7 @@ Bitwarden 兼容密码库服务端——Workers + D1 + KV/R2，不需要 VPS。
 需要一个 Cloudflare 账号和 Node.js 20+。
 
 ```bash
-git clone https://github.com/HelloTrys/BeWards.git
+git clone https://github.com/SoCr4/BeWards.git
 cd BeWards
 npm install
 npx wrangler login

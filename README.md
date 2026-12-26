@@ -39,7 +39,7 @@ at your own server URL.
 Requirements: a Cloudflare account and Node.js 20+.
 
 ```bash
-git clone https://github.com/HelloTrys/BeWards.git
+git clone https://github.com/SoCr4/BeWards.git
 cd BeWards
 npm install
 npx wrangler login
